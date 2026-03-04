@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional CV - Furqaan Nazir</title>
+  <link href="https://cdn.tailwindcss.com/3.4.17" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    
+    .cv-container {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+      overflow: hidden;
+      max-width: 1000px;
+      width: 100%;
+    }
+    
+    .header-section {
+      background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+      padding: 32px;
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .header-section::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -10%;
+      width: 300px;
+      height: 300px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 50%;
+    }
+    
+    .header-content {
+      position: relative;
+      z-index: 1;
+    }
+    
+    .name-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      letter-spacing: -0.5px;
+    }
+    
+    .job-title {
+      font-size: 1.1rem;
+      color: #dbeafe;
+      font-weight: 500;
+      margin-bottom: 16px;
+    }
+    
+    .contact-info {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.9rem;
+      margin-bottom: 16px;
+      color: #e0e7ff;
+    }
+    
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    
+    .skills-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.2);
+      color: white;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      margin-right: 8px;
+      margin-bottom: 8px;
+    }
+    
+    .content-section {
+      padding: 32px;
+    }
+    
+    .section-title {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #e5e7eb;
+      display: inline-block;
+    }
+    
+    .section-title.objective { color: #2563eb; }
+    .section-title.skills { color: #059669; }
+    .section-title.education { color: #d97706; }
+    .section-title.projects { color: #7c3aed; }
+    .section-title.experience { color: #dc2626; }
+    .section-title.certifications { color: #0891b2; }
+    
+    .section {
+      margin-bottom: 20px;
+    }
+    
+    .section-content {
+      margin-top: 10px;
+    }
+    
+    .skill-item {
+      margin-bottom: 10px;
+      font-size: 0.95rem;
+      color: #374151;
+    }
+    
+    .skill-label {
+      font-weight: 600;
+      color: #1f2937;
+    }
+    
+    .project-item,
+    .cert-item {
+      margin-bottom: 12px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #f3f4f6;
+    }
+    
+    .project-item:last-child,
+    .cert-item:last-child {
+      border-bottom: none;
+    }
+    
+    .project-title {
+      font-weight: 600;
+      color: #1f2937;
+      font-size: 0.95rem;
+      margin-bottom: 4px;
+    }
+    
+    .project-description {
+      font-size: 0.9rem;
+      color: #6b7280;
+      line-height: 1.5;
+    }
+    
+    .education-item {
+      margin-bottom: 12px;
+    }
+    
+    .education-degree {
+      font-weight: 600;
+      color: #1f2937;
+      font-size: 0.95rem;
+    }
+    
+    .education-details {
+      font-size: 0.9rem;
+      color: #6b7280;
+      margin-top: 4px;
+    }
+    
+    @media (max-width: 768px) {
+      .contact-info { flex-direction: column; gap: 8px; }
+      .name-title { font-size: 1.8rem; }
+      .content-section { padding: 20px; }
+    }
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="https://cdn.tailwindcss.com/3.4.17" type="text/javascript"></script>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="/_sdk/element_sdk.js" type="text/javascript"></script>
+ </head>
+ <body>
+  <div class="cv-container">
+   <div class="header-section">
+    <div class="header-content">
+     <h1 class="name-title">Furqaan Nazir</h1>
+     <p class="job-title">Frontend Developer Intern (Fresher)</p>
+     <div class="contact-info">
+      <div class="contact-item">
+       <i class="fas fa-envelope"></i> <span>furqaannazir08@gmail.com</span>
+      </div>
+      <div class="contact-item">
+       <i class="fas fa-phone"></i> <span>+91 6006300270</span>
+      </div>
+      <div class="contact-item">
+       <i class="fas fa-map-marker-alt"></i> <span>Ganderbal, J&amp;K</span>
+      </div>
+      <div class="contact-item">
+       <i class="fas fa-globe"></i> <a href="https://furqaan-x.github.io/portfolio/" target="_blank" class="hover:text-white transition">Portfolio</a>
+      </div>
+     </div>
+     <div>
+      <span class="skills-badge">HTML Expertise</span> <span class="skills-badge">CSS Expertise</span> <span class="skills-badge">JavaScript Fundamentals</span> <span class="skills-badge">Fast Learner</span>
+     </div>
+    </div>
+   </div>
+   <div class="content-section">
+    <div class="section">
+     <h2 class="section-title objective">Objective</h2>
+     <div class="section-content">
+      <p style="font-size: 0.95rem; color: #374151; line-height: 1.6;">Results-driven BCA final-year student with a 100% proficiency rating in HTML, CSS, and Web Development. Seeking a Frontend Developer Internship at Imobisoft to leverage my expertise in creating responsive, user-centric interfaces while contributing to real-world projects and professional growth.</p>
+     </div>
+    </div>
+    <div class="section">
+     <h2 class="section-title skills">Core Skills</h2>
+     <div class="section-content">
+      <div class="skill-item">
+       <span class="skill-label">HTML:</span> Built responsive layouts and clean website structures using semantic elements (portfolio and mini projects).
+      </div>
+      <div class="skill-item">
+       <span class="skill-label">CSS:</span> Designed visually appealing, responsive UIs; practiced animations and modern techniques; created branded visuals.
+      </div>
+      <div class="skill-item">
+       <span class="skill-label">JavaScript Fundamentals:</span> Core concepts, DOM basics, and interactivity for UI behavior.
+      </div>
+      <div class="skill-item">
+       <span class="skill-label">Responsive Design:</span> Mobile-first approach, media queries, and cross-browser compatibility.
+      </div>
+     </div>
+    </div>
+    <div class="section">
+     <h2 class="section-title education">Education</h2>
+     <div class="section-content">
+      <div class="education-item">
+       <div class="education-degree">
+        Bachelor of Computer Applications (BCA)
+       </div>
+       <div class="education-details">
+        Govt Degree College Ganderbal | Final Semester
+       </div>
+       <div class="education-details" style="color: #9ca3af; margin-top: 4px;">
+        Expected Graduation: 2024
+       </div>
+      </div>
+     </div>
+    </div>
+    <div class="section">
+     <h2 class="section-title projects">Projects</h2>
+     <div class="section-content">
+      <div class="project-item">
+       <div class="project-title">
+        Personal Portfolio Website
+       </div>
+       <div class="project-description">
+        Developed a fully responsive personal portfolio showcasing projects and skills using HTML5, CSS3, and interactive elements.
+       </div>
+      </div>
+      <div class="project-item">
+       <div class="project-title">
+        Mini E-Commerce UI
+       </div>
+       <div class="project-description">
+        Created a product listing page with hover effects, animations, and responsive grid layout using CSS Grid and Flexbox.
+       </div>
+      </div>
+      <div class="project-item">
+       <div class="project-title">
+        Landing Page Redesign
+       </div>
+       <div class="project-description">
+        Redesigned a company landing page with modern CSS animations, gradient backgrounds, and improved UX/UI principles.
+       </div>
+      </div>
+     </div>
+    </div>
+    <div class="section">
+     <h2 class="section-title certifications">Certifications &amp; Achievements</h2>
+     <div class="section-content">
+      <div class="cert-item">
+       <div class="project-title">
+        Technical Head, CSI Chapter
+       </div>
+       <div class="project-description">
+        Leading web development workshops and mentoring junior students in frontend technologies.
+       </div>
+      </div>
+      <div class="cert-item">
+       <div class="project-title">
+        Web Development Training
+       </div>
+       <div class="project-description">
+        Completed comprehensive training in HTML, CSS, and JavaScript fundamentals with hands-on projects.
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9d6eae6c20dea792',t:'MTc3MjYwNDI0NC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
